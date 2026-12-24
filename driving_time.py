@@ -7,7 +7,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 URL = "https://routes.googleapis.com/directions/v2:computeRoutes"
-A = (35.79041271984645, 51.443680849357754)
+A = (35.82823542599589, 51.426694619360816)
 B = (35.70788400716236, 51.344354423942775)
 
 

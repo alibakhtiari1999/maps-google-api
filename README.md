@@ -2,7 +2,7 @@
 
 This script sends a single Google Routes API request for:
 
-- A (origin): `35.79041271984645, 51.443680849357754`
+- A (origin): `35.82823542599589, 51.426694619360816`
 - B (destination): `35.70788400716236, 51.344354423942775`
 
 It prints the estimated minutes and road distance. `TRAFFIC_UNAWARE` excludes live traffic, but the estimate is not necessarily a free-flow travel time.

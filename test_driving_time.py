@@ -23,7 +23,7 @@ class RoutingTests(unittest.TestCase):
         self.assertEqual(body["travelMode"], "DRIVE")
         self.assertEqual(body["routingPreference"], "TRAFFIC_UNAWARE")
         self.assertEqual(body["origin"]["location"]["latLng"], {
-            "latitude": 35.79041271984645, "longitude": 51.443680849357754,
+            "latitude": 35.82823542599589, "longitude": 51.426694619360816,
         })
         self.assertEqual(body["destination"]["location"]["latLng"], {
             "latitude": 35.70788400716236, "longitude": 51.344354423942775,
